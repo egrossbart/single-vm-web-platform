@@ -37,15 +37,9 @@ app/sites/*/certs/
 # Personal task tracker (not part of the product)
 TODO.md
 
-# Cursor IDE (local rules; not part of the product)
-.cursor/
-
 # Fetched diagnostic bundles (make doctor --fetch)
 diagnostic-*.ndjson
 diagnostic-*.sha256
 
-# Editor / OS noise
-.idea/
-.vscode/
-*.swp
+# OS noise
 *~
