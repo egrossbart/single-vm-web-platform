@@ -2,7 +2,7 @@
 
 **A multi-tenant edge on one Debian VM.** Isolated site stacks, a locked operator plane, and infrastructure you can rebuild from zero with two commands.
 
-[![CI](https://github.com/cha0skvlt/single-vm-web-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/cha0skvlt/single-vm-web-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/egrossbart/single-vm-web-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/egrossbart/single-vm-web-platform/actions/workflows/ci.yml)
 [![Terraform](https://img.shields.io/badge/Terraform-%E2%89%A51.10-7B42BC?style=flat-square&logo=terraform&logoColor=white)](terraform/)
 [![OpenStack](https://img.shields.io/badge/OpenStack-provider%202.1-ED1844?style=flat-square&logo=openstack&logoColor=white)](docs/openstack.md)
 [![Selectel](https://img.shields.io/badge/Selectel-VPC%20profile-FF4F12?style=flat-square)](terraform/examples/selectel.tfvars.example)
